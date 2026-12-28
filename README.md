@@ -14,8 +14,6 @@
 
 - **Forensic AI — [forensicai.flyconan.com](https://forensicai.flyconan.com)** — built automated document and media verification pipelines, deployed on Fly.io.
 
-- **Blue Genie** — AI/ML engineering projects (private client work).
-
 ## Open source
 
 - **[SO-101 Surgical Teleop](https://github.com/Abd-alrhman1/so101-surgical-teleop)** — 4-arm surgical teleoperation testbed: 2 leader arms (AS5600 encoder input) drive 2 follower arms (MG996R actuated); teleop sessions record `(leader joints, actions, camera frames)` episodes for imitation learning. ROS 2 control stack, dual-arm MuJoCo surgery scene, URDF/digital-twin tooling, printable bracket CAD.
