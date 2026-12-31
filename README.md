@@ -8,7 +8,7 @@
 
 > Code lives in private repositories (employer IP). Claims are verifiable through the public pages linked below.
 
-- **[AEcelerate](https://www.aecelerate.com/team)** — sole AI Engineer on a patent-pending clinical-trials AI platform (USPTO patent pending). Built the ML data/statistical pipelines and adverse-event detection systems. Platform **adopted by King Hussein Cancer Center (Jordan)** and **staged for integration with Mayo Clinic**. Team page lists my role publicly.
+- **[AEcelerate](https://www.aecelerate.com/team)** — sole AI Engineer on a patent-pending clinical-trials AI platform (USPTO patent pending). Built the ML data/statistical pipelines and adverse-event detection systems. Platform **in partnership with King Hussein Cancer Center (Jordan) and Mayo Clinic**. Team page lists my role publicly.
 
 - **[Munasek](https://munasek.com)** — second AI engineer on a live regulatory-compliance platform: RAG pipelines over the Saudi Building Code, Civil Defense and municipal regulations, with structural scenario generation.
 
